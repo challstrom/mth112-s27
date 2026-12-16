@@ -1,0 +1,14 @@
+---
+title: "Precalculus"
+subtitle: "University of Portland<br>Spring 2026"
+image: images/a-chosen-soul-Q_gpG90dW7c-unsplash.jpg
+about: # https://quarto.org/docs/websites/website-about.html
+  template: trestles
+  image-shape: rounded
+toc: false  
+---
+
+## Welcome!
+
+In our classroom, diversity and individual differences are respected, appreciated, and recognized as a source of strength. I support the use of mathematics as an analytic tool to challenge power, privilege, and oppression. It is our collective responsibility to create a welcoming space where ideas can be challenged while individuals are respected. I ask you to support one another as you develop as mathematicians and analytic thinkers.
+

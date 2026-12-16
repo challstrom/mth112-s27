@@ -1,0 +1,13 @@
+---
+title: "Another Post"
+description: "Post description for random post"
+author: "Alicia"
+date: "5/23/2021"
+image: "cover.jpg"
+categories:
+  - Science
+  - Data
+---
+
+
+

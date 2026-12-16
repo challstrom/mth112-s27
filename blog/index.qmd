@@ -1,0 +1,25 @@
+---
+title: "Weekly Summaries"
+listing:
+  - id: sample
+    contents: /
+    type: default
+    fields: [date, image, title, description]
+    date-format: MMM D
+    sort: "date"
+  - id: files
+    contents: other-listings.yaml
+    type: table
+    fields: [title, description]
+    sort-ui: false
+    filter-ui: false
+    date-format: MM D
+---
+
+::: {#sample}
+:::
+
+### This would be addtional text.
+
+::: {#files}
+:::

@@ -1,0 +1,57 @@
+/*-- scss:defaults --*/
+
+// Sass Variables
+// https://quarto.org/docs/output-formats/html-themes.html#sass-variables
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Prata&display=swap');
+
+
+$theme-light: #FCF9EC;
+$theme-lightpurple: #C9B5E0;
+$theme-darkpurple: #6061B6;
+$theme-deeppurple: #00105B;
+$theme-black: black;
+
+/* Colors */
+$body-bg: $theme-light;
+$body-color: $theme-deeppurple;
+$link-color: $theme-darkpurple;
+
+/* Fonts */
+$font-family-sans-serif: "Inter", sans-serif;
+$font-size-root: 12px;
+
+/*-- scss:rules --*/
+
+h1 {
+  color: $theme-deeppurple;
+}
+
+h2 {
+  font-size: 1.5rem;
+  color: $theme-deeppurple;
+}
+
+h3 {
+  color: $theme-deeppurple;
+  font-size: 1.3rem;
+}
+
+.navbar * {
+  color: $theme-light;
+  background-color: $theme-darkpurple;
+}
+
+span.navbar-title {
+  color: $theme-light;
+  transition-duration: 0.5s;
+  
+  &:hover {
+    color: lighten($theme-light, 10%);
+    transition-duration: 0.5s;
+  }
+}
+
+.btn {
+  border-radius: 10px;
+}

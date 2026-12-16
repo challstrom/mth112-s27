@@ -1,0 +1,32 @@
+project:
+  type: website
+  output-dir: docs
+  title: "Precalculus"
+
+website:
+  title: "MTH 112<br>Spring 2026"
+  page-footer: "Made with Quarto"
+  page-navigation: true
+
+  navbar:
+    background: "$theme-darkpurple"
+    color: "$theme-light"
+    right:
+      - text: "Syllabus"
+        menu:
+          - syllabus.qmd
+          - ai_policy.qmd
+      - href: blog/index.qmd
+  
+  
+    
+format:
+  html:
+    fontsize: 1em
+    theme: [cosmo, styles.scss]
+    toc: true
+
+editor: visual
+
+filters:
+    - schedule.lua
