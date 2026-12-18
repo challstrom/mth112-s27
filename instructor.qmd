@@ -1,0 +1,50 @@
+---
+title: "Instructor"
+format: html
+---
+
+
+::: columns
+::: {.column width="65%"}
+**Chris Hallstrom, PhD** <br> (he/him)
+
+Hi!  I'm your instructor and I'm looking forward to working with you this semester.  Students sometimes ask how they should address me. While I won't be offended if you use my first name, I know that many students aren't comfortable doing so. I also recognize that I have some amount of privilege in this regard and that many of my colleagues would find it disrespecful or presumptuous to use first names. In solidarity with them I'd suggest that you call me "Dr. Hallstrom" or "Prof. Hallstrom".
+
+-   ["My First Name"](https://docs.google.com/document/d/1bGDW6BChhG-DvPlli__AoJJQUf0TfFrL9tFEJNgTvvs/edit?usp=sharing) by Susan Harlan, *The South Carolina Review*, 2017 (49.2)
+
+-   ["Tenure, She Wrote"](https://tenureshewrote.wordpress.com/2014/03/11/feel-ree-to-call-me-dr/)
+
+
+:::
+
+::: {.column width="5%"}
+:::
+
+::: {.column width="30%"}
+![](images/cch_raingear.png)
+
+:::
+:::
+
+### Contact Information
+
+- **Office:** Buckley Center 270 -- on the second floor of the NW wing (my window overlooks the main quad). While I do have specific times set aside for [drop-in hours](support.qmd#drop-in-hours), you are always welcome to stop by at anytime!
+- **Office Phone:** (503) 943-7165
+- **Email:** [hallstro\@up.edu](mailto: hallstro@up.edu)\
+Email is a good way to communicate with me. If you send me email after 5pm, however, there's a good chance that I will not see it until the following morning. Similarly, I don't check my email regularly on weekends so you might not get a reply until Monday. I will do my best to respond as soon as I am able, but if you haven't heard back from me in a timely manner - please feel free to follow-up!
+
+
+### Drop-In Hours
+
+I am tentatively scheduling drop-in help hours during the following times:
+
+- MT 4:00-5:00
+- WTh 1-2
+
+You are welcome to stop by during these times to ask questions or get help on any aspect of the class.  Note that it's okay if don't have a specific question -- if you're feeling lost or uneasy about anything, please stop by!  You are also more than welcome to stop by any other time -- the times above are simply times that you can be confident you'll find me in my office.
+
+::: {.callout-note}
+
+I am writing this before the semester starts and these times are subject to change.
+
+:::

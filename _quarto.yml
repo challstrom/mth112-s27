@@ -1,32 +1,74 @@
 project:
-  type: website
-  output-dir: docs
+  type: book
   title: "Precalculus"
+  output-dir: docs
 
-website:
-  title: "MTH 112<br>Spring 2026"
+author-title: "Instructor"
+
+book:
+  title: "MTH 112 :: Precalculus"
+  subtitle: "University of Portland"
+  author: 
+    - name: "Chris Hallstrom"
+      degrees: PhD
+      affilliations:
+        - University of Portland
+  date: "12/17/2026"
+  date-format: "[Spring 2027]"
   page-footer: "Made with Quarto"
   page-navigation: true
-
-  navbar:
-    background: "$theme-darkpurple"
-    color: "$theme-light"
-    right:
-      - text: "Syllabus"
-        menu:
-          - syllabus.qmd
-          - ai_policy.qmd
-      - href: blog/index.qmd
+  search: 
+    location: navbar
+    type: overlay
+  downloads: [pdf]
+  chapters:
+    - index.qmd
+    - syllabus.qmd
+    - schedule.qmd
+    - instructor.qmd
   
+  sidebar:
+    style: "docked"
+    background: "$theme-light"
+  
+  navbar:
+    background: "$theme-deepblue"
+    right:
+      - href: syllabus.qmd
+      - href: instructor.qmd
+      
+    
+
   
     
 format:
   html:
-    fontsize: 1em
     theme: [cosmo, styles.scss]
     toc: true
+    toc-title: "On this page"
+    link-external-newwindow: true
+    number-sections: false
+  pdf:
+    documentclass: scrreprt
+    number-sections: true
+    number-depth: 2
+    toc: true
+    classoption: [notitlepage]
+    geometry:
+      - inner=3cm
+      - outer=4cm
+      - top=3cm
+      - bottom=4cm
+      - ignorehead
+      - ignorefoot
+    pdfengine: xelatex
+    mainfont: "Times New Roman"
+    sansfont: "Arial"
+    monofont: "Courier New"
+    mathfont: "TeX Gyre Termes Math"
+    include-in-header: include-in-header.tex
 
-editor: visual
+editor: source
 
-filters:
-    - schedule.lua
+#filters:
+#    - schedule.lua

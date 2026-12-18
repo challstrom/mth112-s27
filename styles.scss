@@ -6,40 +6,42 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Prata&display=swap');
 
 
-$theme-light: #FCF9EC;
-$theme-lightpurple: #C9B5E0;
-$theme-darkpurple: #6061B6;
-$theme-deeppurple: #00105B;
+$theme-light: #F3F6F4;
+$theme-deepblue: #253C6D;
+$theme-darkblue: #30497D;
+$theme-blue: #455B8A;
+$theme-orange: #F2842F;
 $theme-black: black;
+$theme-deeppurple: #00105B;
 
 /* Colors */
 $body-bg: $theme-light;
 $body-color: $theme-deeppurple;
-$link-color: $theme-darkpurple;
+$link-color: $theme-blue;
 
 /* Fonts */
 $font-family-sans-serif: "Inter", sans-serif;
-$font-size-root: 12px;
+$font-size-root: 15px;
 
 /*-- scss:rules --*/
 
 h1 {
-  color: $theme-deeppurple;
+  color: $theme-deepblue;
 }
 
 h2 {
   font-size: 1.5rem;
-  color: $theme-deeppurple;
+  color: $theme-darkblue;
 }
 
 h3 {
-  color: $theme-deeppurple;
+  color: $theme-orange;
   font-size: 1.3rem;
 }
 
 .navbar * {
   color: $theme-light;
-  background-color: $theme-darkpurple;
+  background-color: $theme-deepblue;
 }
 
 span.navbar-title {
@@ -50,6 +52,10 @@ span.navbar-title {
     color: lighten($theme-light, 10%);
     transition-duration: 0.5s;
   }
+}
+
+.caps {
+  text-transform: uppercase;
 }
 
 .btn {

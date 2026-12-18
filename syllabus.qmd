@@ -9,75 +9,7 @@ In this course we will explore tools and concepts foundational to the study of c
 We will also work on developing a productive mathematical disposition, including persistence in problem-solving, evaluating the reasoning of others, and formulating mathematical justifications. This course is designed for students intending to continue to MTH 201 (Calculus I); it does not fulfill the UP core math requirement.
 
 
-## Schedule
 
-Our class meets at the following times:
-
-- MWF 11:25-12:20, DB 230
-- T 11:20-12:15, DB 230
-
-Note that on Tuesdays, we only meet for 55 minutes although  we do have the room for the whole 85 minutes.  I will usually be available for questions or help during that extra time.
-
-### Important Dates {#sec-important-dates}
-
--   **Mon, Jan. 11:** Classes begin
--   **Fri, Jan. 11:** Last day to add/drop
--   **Mon, Jan. 18:** MLK Day (no classes)
--   **Tues, Feb. 23:** Mid-semester check-in
--   **Mon-Fri, Mar. 1-5**: Spring Break
--   **Fri-Mon, Mar. 26-29**: Easter Break
--   **Mon, Apr. 12:** Last day to Withdraw
--   **Tues, Apr. 13:** Scholarship Day (no classes; special schedule)
--   **Fri, Apr.  23:**: Last day of classes
--   **Tues, Apr. 27**: Final check-in, 1:30-3:30.
-
-
-## Instructor
-
-::: columns
-::: {.column width="65%"}
-**Chris Hallstrom, PhD** <br> (he/him)
-
-Hi!  I'm your instructor and I'm looking forward to working with you this semester.  Students sometimes ask how they should address me. While I won't be offended if you use my first name, I know that many students aren't comfortable doing so. I also recognize that I have some amount of privilege in this regard and that many of my colleagues would find it disrespecful or presumptuous to use first names. In solidarity with them I'd suggest that you call me "Dr. Hallstrom" or "Prof. Hallstrom".
-
--   ["My First Name"](https://docs.google.com/document/d/1bGDW6BChhG-DvPlli__AoJJQUf0TfFrL9tFEJNgTvvs/edit?usp=sharing) by Susan Harlan, *The South Carolina Review*, 2017 (49.2)
-
--   ["Tenure, She Wrote"](https://tenureshewrote.wordpress.com/2014/03/11/feel-ree-to-call-me-dr/)
-
-
-:::
-
-::: {.column width="5%"}
-:::
-
-::: {.column width="30%"}
-![](images/cch_raingear.png)
-
-:::
-:::
-
-### Contact Information
-
-- **Office:** Buckley Center 270 -- on the second floor of the NW wing (my window overlooks the main quad). While I do have specific times set aside for [drop-in hours](support.qmd#drop-in-hours), you are always welcome to stop by at anytime!
-- **Office Phone:** (503) 943-7165
-- **Email:** [hallstro\@up.edu](mailto: hallstro@up.edu)\
-Email is a good way to communicate with me. If you send me email after 5pm, however, there's a good chance that I will not see it until the following morning. Similarly, I don't check my email regularly on weekends so you might not get a reply until Monday. I will do my best to respond as soon as I am able, but if you haven't heard back from me in a timely manner - please feel free to follow-up!
-
-
-### Drop-In Hours
-
-I am tentatively scheduling drop-in help hours during the following times:
-
-- MT 4:00-5:00
-- WTh 1-2
-
-You are welcome to stop by during these times to ask questions or get help on any aspect of the class.  Note that it's okay if don't have a specific question -- if you're feeling lost or uneasy about anything, please stop by!  You are also more than welcome to stop by any other time -- the times above are simply times that you can be confident you'll find me in my office.
-
-::: {.callout-note}
-
-I am writing this before the semester starts and these times are subject to change.
-
-:::
 
 
 ## Course Materials
@@ -141,32 +73,24 @@ By the end of the semester you will be able to...
 
 The specific topics covered in this course are organized as the Learning Targets listed below. Your goal over the course of the semester is to develop your understanding of these topics and to demonstrate that understanding via various assessment tasks – primarily our weekly check-ins. These topics are generally aligned with the indicated sections of our book.
 
-### Algebra
 
-Although 
-A1 Solving equations and inequalities
-
-:   I can use algebraic operations to solve equations and evaluate inequalities.
-
-A2 Factoring, multiplying, and rational expressions
-
-:   I can rewrite rational and polynomial expressions through factoring, polynomial multiplication, and simplifying fractional expressions.
+ 
 
 ### Functions
 
-F1 Inputs and outputs
+* F1 Inputs and Outputs 
 
 :   I can use function notation, find and simplify the output of a function given an input, and find an input that produces a given output; I can do this for functions given by a formula, a table, and a graph. (1.1 & 1.2)
 
-F2 Rate of change
+F2 Rates of Change
 
 :   I can find the average rate of change in a function on a given interval and interpret the meaning. (1.3)
 
-F3 Linear and quadratic functions
+F3 Linear and Quadratic Functions
 
 :   I can model linear and quadratic relationships with equations and find key features graphically and algebraically. (1.4 & 1.5)
 
-F4 Compositions
+F4 Composition of Functions
 
 :   I can find the composition of functions given graphs, tables, and contexts, and interpret the meaning (1.6)
 
@@ -174,21 +98,21 @@ F5 Inverses
 
 :   I can determine whether a function has an inverse and find the formula of the inverse of basic functions that have an inverse. (1.7)
 
-F6 Translations and piecewise functions
+F6 Translations and Piecewise Functions
 
 :   I can translate graphs functions and construct piecewise functions. (1.8 & 1.9)
 
-F7 Function review
+F7 Function Review
 
 :   I can interpret, represent, and evaluate problems using all previous function learning objectives.
 
-### Trigonoetry
+### Trigonometry
 
-T1 Unit circle and arc length
+T1 Unit Circle and Arc Length
 
 :   I can generate graphs of a circular functions given appropriate information about the circle being traversed, and describe key features of the function. (2.1, 2.2, & 2.3)
 
-T2 Sinusoidal functions
+T2 Sinusoidal Functions
 
 :   I can find the amplitude, period, and midline of a transformed version of the basic sine or cosine function; and I can find the formulas for transformed versions of the basic sine or cosine function that have certain described properties. (2.4)
 
@@ -235,6 +159,13 @@ R1 Polynomials and Power Functions
 R2 Rational Functions
 
 :   I can identify important features of rational functions, such as the asymptotes, end behavior, intercepts and holes. I can find the formula of a rational function that fits given data about its behavior. (5.4 & 5.5)
+
+### Algebra
+
+Although not a formal learning target, a solid foundation in algebra is needed to successfully complete this course.  As part of our work, therefore, we will review and solidify knowledge as needed.  In particular, you should be able to
+
+- use algebraic operations to solve equations and evaluate inequalities
+- rewrite rational and polynomial expressions through factoring, polynomial multiplication, and simplifying fractional expressions.
 
 ## Mathematical Practice
 

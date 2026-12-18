@@ -1,0 +1,20 @@
+---
+title: "Chapter 1"
+format: 
+  html:
+    number-sections: true
+---
+
+Notes on Active Prelude to Calculus
+
+# Relating Changing Quantities
+
+## Changing in Tandem
+
+::: {.callout-note appearance="minimal"}
+### Motivating Questions
+
+- If we have two quantities changing in tandem, how can we connect them and understand how a change in one affects the other?
+- Case study:  in filling a tank of water, what quantites are changing?
+
+:::

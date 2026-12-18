@@ -1,0 +1,24 @@
+\addtokomafont{disposition}{\rmfamily}
+\KOMAoptions{headings=small}
+\KOMAoptions{titlepage=false}
+
+%\setuptoc{toc}{leveldown}
+\renewcommand{\clearpage}{}
+
+\usepackage{enumitem}
+
+\RedeclareSectionCommand[
+  %runin=false,
+  afterindent=false,
+  beforeskip=\baselineskip,
+  afterskip=\baselineskip]{chapter}
+\RedeclareSectionCommand[
+  %runin=false,
+  afterindent=false,
+  beforeskip=0.5\baselineskip,
+  afterskip=.25\baselineskip]{section}
+\RedeclareSectionCommand[
+  %runin=false,
+  afterindent=false,
+  beforeskip=0.25\baselineskip,
+  afterskip=0.25\baselineskip]{subsection}
